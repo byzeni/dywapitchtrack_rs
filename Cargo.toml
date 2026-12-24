@@ -1,10 +1,10 @@
 [package]
 name = "dywapitchtrack"
 description = "A Rust implementation of dywapitchtrack by Antoine Schmitt"
-authors = ["Nico Franke <nico.franke01@gmail.com>"]
+authors = ["Nina Franke <nina.franke01@gmail.com>"]
 license = "MIT"
-homepage = "https://github.com/ZerNico/dywapitchtrack_rs"
-repository = "https://github.com/ZerNico/dywapitchtrack_rs"
+homepage = "https://github.com/byzeni/dywapitchtrack_rs"
+repository = "https://github.com/byzeni/dywapitchtrack_rs"
 keywords = ["pitch", "detection", "frequency", "dywapitchtrack", "audio"]
 categories = ["multimedia", "no-std", "algorithms"]
 version = "0.2.0"
